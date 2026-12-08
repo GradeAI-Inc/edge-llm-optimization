@@ -1,0 +1,35 @@
+# Model weights and checkpoints: never committed
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Raw results and logs: keep on the machine, reference the path
+results/raw/
+*.log
+wandb/
+runs/
+
+# Local configuration and secrets
+.env
+.env.*
+*.local.yaml
+*.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
