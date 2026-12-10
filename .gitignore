@@ -33,3 +33,6 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+# Third-party paper PDFs: local copies only, not redistributed
+papers/pdf/

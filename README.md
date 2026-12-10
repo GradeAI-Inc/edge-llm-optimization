@@ -34,7 +34,7 @@ Results on other hardware are welcome when the configuration is stated in full.
 | [`adaptive-depth/`](adaptive-depth/) | Choosing at inference time how many layers to run: layer looping for quality, early exit for speed |
 | [`kv-cache/`](kv-cache/) | KV-cache compression, tiering and prefix caching |
 | [`eval/`](eval/) | Shared harness that measures speed, quality and memory in one run |
-| [`papers/`](papers/) | Per-paper reproduction scripts and result tables |
+| [`papers/`](papers/) | Reading list: related papers by other groups, each with a short note in English and Chinese |
 
 ## Reporting rules
 
@@ -67,4 +67,4 @@ Models and datasets referenced by the scripts keep their own licenses; check the
 
 ## Citation
 
-Citation details will be added with the first paper.
+Citation details will be added with the first paper. Reproduction scripts and result tables for our own papers will be added in a `publications/` directory at that point.
