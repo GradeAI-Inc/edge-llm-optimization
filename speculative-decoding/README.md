@@ -10,4 +10,6 @@ A cheap drafter proposes several tokens; the full model verifies them in one pas
 
 **Status:** no code yet.
 
-Each experiment added here records the draft method, draft length, acceptance rate, and results from the shared harness in [`../eval/`](../eval/).
+**Related reading:** [DMTP](../papers/notes/2611.37561_dmtp.md) (native MTP for the first draft token, a parallel drafter for the rest).
+
+Experiments go in `experiments/YYYY-MM-DD_<short-name>/` (see [CONTRIBUTING](../CONTRIBUTING.md)). Each one records the draft method, draft length, acceptance rate, and results from the shared harness in [`../eval/`](../eval/).

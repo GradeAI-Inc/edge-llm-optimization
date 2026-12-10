@@ -10,4 +10,4 @@ Reducing what the key-value cache costs in memory, and reusing it across request
 
 **Status:** no code yet.
 
-Each experiment added here records context length, cache hit rate, peak memory, and results from the shared harness in [`../eval/`](../eval/).
+Experiments go in `experiments/YYYY-MM-DD_<short-name>/` (see [CONTRIBUTING](../CONTRIBUTING.md)). Each one records context length, cache hit rate, peak memory, and results from the shared harness in [`../eval/`](../eval/).

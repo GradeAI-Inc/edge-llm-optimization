@@ -8,4 +8,4 @@ Low-bit weight formats for open-weight models on edge hardware.
 
 **Status:** no code yet.
 
-Each experiment added here records the source model and revision, the quantization tool and its commit, the calibration data, and results from the shared harness in [`../eval/`](../eval/).
+Experiments go in `experiments/YYYY-MM-DD_<short-name>/` (see [CONTRIBUTING](../CONTRIBUTING.md)). Each one records the source model and revision, the quantization tool and its commit, the calibration data, and results from the shared harness in [`../eval/`](../eval/).

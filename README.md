@@ -36,6 +36,8 @@ Results on other hardware are welcome when the configuration is stated in full.
 | [`eval/`](eval/) | Shared harness that measures speed, quality and memory in one run |
 | [`papers/`](papers/) | Reading list: related papers by other groups, each with a short note in English and Chinese |
 
+Experiments live inside each technique directory as `experiments/YYYY-MM-DD_<short-name>/`. [CONTRIBUTING.md](CONTRIBUTING.md) says where data, results and papers go and what must stay out.
+
 ## Reporting rules
 
 A number without its conditions cannot be compared with anything. Every throughput or quality figure in this repository states:

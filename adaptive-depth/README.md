@@ -13,4 +13,6 @@ Both are the same control turned in opposite directions, so they share code and 
 
 **Status:** no code yet.
 
-Each experiment added here records the layer range, the number of passes or the exit rule, and results from the shared harness in [`../eval/`](../eval/).
+**Related reading:** [Scaling Looped Language Models](../papers/notes/2612.13385_looped-lm.md) (layer looping with fine-tuning; expert-tied second pass).
+
+Experiments go in `experiments/YYYY-MM-DD_<short-name>/` (see [CONTRIBUTING](../CONTRIBUTING.md)). Each one records the layer range, the number of passes or the exit rule, and results from the shared harness in [`../eval/`](../eval/).
