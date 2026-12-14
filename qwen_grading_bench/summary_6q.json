@@ -1,0 +1,144 @@
+[
+ {
+  "model": "qwen27b",
+  "tag": "q27",
+  "repeats": 2,
+  "ocr_secs": 46.3,
+  "grade_secs": 1263.8,
+  "name_exact": "9/10",
+  "id_exact": "10/10",
+  "in_range_pct": 92.5,
+  "per_q_in_range_pct": {
+   "q1": 100,
+   "q2": 95,
+   "q3": 100,
+   "q4": 100,
+   "q5": 60,
+   "q6": 100
+  },
+  "q_mae_vs_point": 0.468,
+  "mean_dist_outside_range": 0.117,
+  "parse_failures": 0,
+  "false_deductions": "0/58",
+  "errors_caught": "24/24",
+  "total_mae": 1.74,
+  "total_bias": -1.24,
+  "spearman": 0.823,
+  "run_to_run_sd": 0.38,
+  "jinyue_vs_sam_gap": 0.4,
+  "mean_completion_tokens": 1723,
+  "totals": {
+   "Alex Placeholderson": [
+    36.4,
+    35.9
+   ],
+   "Jinyue Song": [
+    36.57,
+    35.27
+   ],
+   "Sam Mockstudent": [
+    36.27,
+    35.77
+   ],
+   "Pat Synthdata": [
+    28.87,
+    28.87
+   ],
+   "Jordan Testaccount": [
+    34.6,
+    36.0
+   ],
+   "Riley Fictional": [
+    32.7,
+    32.6
+   ],
+   "Morgan Sandboxuser": [
+    36.5,
+    39.7
+   ],
+   "Casey Notarealperson": [
+    12.26,
+    12.76
+   ],
+   "Quinn Sampleonly": [
+    34.95,
+    34.95
+   ],
+   "Skyler Trainingrow": [
+    32.4,
+    32.2
+   ]
+  }
+ },
+ {
+  "model": "qwen27b",
+  "tag": "mtp_base_a",
+  "repeats": 2,
+  "ocr_secs": 51.4,
+  "grade_secs": 1306.2,
+  "name_exact": "9/10",
+  "id_exact": "10/10",
+  "in_range_pct": 92.5,
+  "per_q_in_range_pct": {
+   "q1": 100,
+   "q2": 100,
+   "q3": 90,
+   "q4": 100,
+   "q5": 65,
+   "q6": 100
+  },
+  "q_mae_vs_point": 0.422,
+  "mean_dist_outside_range": 0.106,
+  "parse_failures": 0,
+  "false_deductions": "2/58",
+  "errors_caught": "24/24",
+  "total_mae": 2.39,
+  "total_bias": -2.13,
+  "spearman": 0.829,
+  "run_to_run_sd": 0.28,
+  "jinyue_vs_sam_gap": 3.55,
+  "mean_completion_tokens": 1648,
+  "totals": {
+   "Alex Placeholderson": [
+    35.6,
+    35.6
+   ],
+   "Jinyue Song": [
+    36.57,
+    35.77
+   ],
+   "Sam Mockstudent": [
+    32.77,
+    32.47
+   ],
+   "Pat Synthdata": [
+    24.87,
+    25.37
+   ],
+   "Jordan Testaccount": [
+    35.5,
+    35.6
+   ],
+   "Riley Fictional": [
+    31.77,
+    31.87
+   ],
+   "Morgan Sandboxuser": [
+    36.5,
+    39
+   ],
+   "Casey Notarealperson": [
+    12.75,
+    11.85
+   ],
+   "Quinn Sampleonly": [
+    34.65,
+    34.65
+   ],
+   "Skyler Trainingrow": [
+    32.5,
+    32.1
+   ]
+  }
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "rounds": [
+  {
+   "config": "base",
+   "wall_s": 168.4,
+   "tokens": 28556,
+   "tok_per_s": 169.6,
+   "accept_len": 2.757,
+   "per_position": [
+    0.759,
+    0.569,
+    0.429
+   ],
+   "request_steps": 10363,
+   "step_ms": 519.9
+  },
+  {
+   "config": "vocab32k_fp8",
+   "wall_s": 151.8,
+   "tokens": 31614,
+   "tok_per_s": 208.2,
+   "accept_len": 2.731,
+   "per_position": [
+    0.758,
+    0.557,
+    0.416
+   ],
+   "request_steps": 11578,
+   "step_ms": 419.6
+  },
+  {
+   "config": "vocab32k_fp8",
+   "wall_s": 150.6,
+   "tokens": 30076,
+   "tok_per_s": 199.7,
+   "accept_len": 2.721,
+   "per_position": [
+    0.751,
+    0.553,
+    0.417
+   ],
+   "request_steps": 11059,
+   "step_ms": 435.7
+  },
+  {
+   "config": "base",
+   "wall_s": 166.1,
+   "tokens": 28964,
+   "tok_per_s": 174.4,
+   "accept_len": 2.74,
+   "per_position": [
+    0.761,
+    0.56,
+    0.419
+   ],
+   "request_steps": 10573,
+   "step_ms": 502.7
+  }
+ ],
+ "summary": [
+  {
+   "config": "base",
+   "tok_per_s": [
+    169.6,
+    174.4
+   ],
+   "mean": 172.0,
+   "rel": 0.0,
+   "accept_len": 2.748,
+   "per_position": [
+    0.76,
+    0.565,
+    0.424
+   ]
+  },
+  {
+   "config": "vocab32k_fp8",
+   "tok_per_s": [
+    208.2,
+    199.7
+   ],
+   "mean": 203.9,
+   "rel": 0.1858,
+   "accept_len": 2.726,
+   "per_position": [
+    0.754,
+    0.555,
+    0.416
+   ]
+  }
+ ]
+}

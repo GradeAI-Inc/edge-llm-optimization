@@ -1,0 +1,92 @@
+{
+ "rounds": [
+  {
+   "config": "selfdistil",
+   "wall_s": 166.9,
+   "tokens": 31634,
+   "tok_per_s": 189.6,
+   "accept_len": 2.805,
+   "per_position": [
+    0.779,
+    0.587,
+    0.44
+   ],
+   "request_steps": 11281,
+   "step_ms": 473.3
+  },
+  {
+   "config": "selfdistil_vocab32k_fp8",
+   "wall_s": 139.3,
+   "tokens": 28499,
+   "tok_per_s": 204.6,
+   "accept_len": 2.823,
+   "per_position": [
+    0.783,
+    0.586,
+    0.453
+   ],
+   "request_steps": 10102,
+   "step_ms": 441.2
+  },
+  {
+   "config": "selfdistil_vocab32k_fp8",
+   "wall_s": 149.7,
+   "tokens": 32535,
+   "tok_per_s": 217.3,
+   "accept_len": 2.784,
+   "per_position": [
+    0.771,
+    0.577,
+    0.435
+   ],
+   "request_steps": 11691,
+   "step_ms": 409.7
+  },
+  {
+   "config": "selfdistil",
+   "wall_s": 160.1,
+   "tokens": 29736,
+   "tok_per_s": 185.7,
+   "accept_len": 2.827,
+   "per_position": [
+    0.786,
+    0.592,
+    0.449
+   ],
+   "request_steps": 10522,
+   "step_ms": 486.9
+  }
+ ],
+ "summary": [
+  {
+   "config": "selfdistil",
+   "tok_per_s": [
+    189.6,
+    185.7
+   ],
+   "mean": 187.6,
+   "rel": 0.0,
+   "accept_len": 2.816,
+   "per_position": [
+    0.782,
+    0.589,
+    0.445
+   ]
+  },
+  {
+   "config": "selfdistil_vocab32k_fp8",
+   "tok_per_s": [
+    204.6,
+    217.3
+   ],
+   "mean": 210.9,
+   "rel": 0.1242,
+   "accept_len": 2.803,
+   "per_position": [
+    0.777,
+    0.581,
+    0.444
+   ]
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+  "id": "rubric_48a86d30",
+  "title": "ECS20 Quiz 1 Solution.pdf_20260326_232923",
+  "description": "Uploaded from ECS20 Quiz 1 Solution.pdf.pdf (Course: ce96afdb-9133-4388-9493-e01f5880297f)",
+  "content": {
+    "questions": [
+      {
+        "question_id": "q1",
+        "title": "Question 1: Expand the following summation",
+        "question_text": "1. (2 points) Expand the following:  \\sum_{i=1}^{4} 4i = 4*1 + 4*2 + 4*3 + 4*4 ",
+        "max_score": 2,
+        "standard_answer": "The expansion of the summation is 4*1 + 4*2 + 4*3 + 4*4",
+        "question_type": "short_answer",
+        "answer_key_points": [
+          "Correctly identifies the terms in the expansion (4*1, 4*2, 4*3, 4*4)",
+          ""
+        ],
+        "banded_criteria": [
+          {
+            "points": 2,
+            "description": "Correct expansion and final sum",
+            "id": "q1_banded_0"
+          },
+          {
+            "points": 1,
+            "description": "Correct expansion but incorrect sum, or correct sum with incomplete expansion",
+            "id": "q1_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect expansion or missing work",
+            "id": "q1_banded_2"
+          }
+        ],
+        "learning_objectives": [
+          "Correctly identifies the terms in the expansion (4*1, 4*2, 4*3, 4*4)"
+        ],
+        "grading_criteria": [
+          {
+            "points": 2,
+            "description": "Correct expansion and final sum",
+            "id": "q1_banded_0"
+          },
+          {
+            "points": 1,
+            "description": "Correct expansion but incorrect sum, or correct sum with incomplete expansion",
+            "id": "q1_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect expansion or missing work",
+            "id": "q1_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q1_r1",
+            "description": "Missing or incorrect key point: Correctly identifies the terms in the expansion (4*1, 4*2, 4*3, 4*4)",
+            "deduction": 1,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q1_r2",
+            "description": "Missing or incorrect key point: Correctly calculates the final sum (40)",
+            "deduction": 1,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q1_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q1_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 0.6,
+        "llm_mode_recommendation": "deductive",
+        "mode_recommendation": "deductive",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Structured answer with enumerable errors; deductive scoring is recommended.",
+        "selected_scoring_mode": "deductive",
+        "scoring_mode": "deductive"
+      },
+      {
+        "question_id": "q2",
+        "title": "Question 2: Re-write the following using the sum notation",
+        "question_text": "2. (2 points) Re-write the following using the sum notation:\\ny, y+1, y+2, y+3\n y + (y+1) + (y+2) + (y+3) = \\sum_{i=0}^{3} (y+i) ",
+        "max_score": 2,
+        "standard_answer": "y + (y+1) + (y+2) + (y+3) = \\sum_{i=0}^{3} (y+i)",
+        "question_type": "short_answer",
+        "answer_key_points": [
+          "Correctly identifies the summation index range from 0 to 3",
+          "Correctly formulates the general term (y+i) inside the summation"
+        ],
+        "banded_criteria": [
+          {
+            "points": 2,
+            "description": "Correct and complete: The student writes the summation with the correct limits (i=0 to 3) and the correct general term (y+i).",
+            "id": "q2_banded_0"
+          },
+          {
+            "points": 1,
+            "description": "Partially correct: The student gets either the limits or the general term correct, but not both.",
+            "id": "q2_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing: The student provides an incorrect formula or no answer.",
+            "id": "q2_banded_2"
+          }
+        ],
+        "learning_objectives": [
+          "Correctly identifies the summation index range from 0 to 3",
+          "Correctly formulates the general term (y+i) inside the summation"
+        ],
+        "grading_criteria": [
+          {
+            "points": 2,
+            "description": "Correct and complete: The student writes the summation with the correct limits (i=0 to 3) and the correct general term (y+i).",
+            "id": "q2_banded_0"
+          },
+          {
+            "points": 1,
+            "description": "Partially correct: The student gets either the limits or the general term correct, but not both.",
+            "id": "q2_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing: The student provides an incorrect formula or no answer.",
+            "id": "q2_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q2_r1",
+            "description": "Missing or incorrect key point: Correctly identifies the summation index range from 0 to 3",
+            "deduction": 1,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q2_r2",
+            "description": "Missing or incorrect key point: Correctly formulates the general term (y+i) inside the summation",
+            "deduction": 1,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q2_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q2_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 0.6,
+        "llm_mode_recommendation": "deductive",
+        "mode_recommendation": "deductive",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Structured answer with enumerable errors; deductive scoring is recommended.",
+        "selected_scoring_mode": "deductive",
+        "scoring_mode": "deductive"
+      },
+      {
+        "question_id": "q3",
+        "title": "Question 3: Identify propositions and their truth values",
+        "question_text": "3. (6 points) Please state if the following are propositions. If they are please state their truth\\na. 2+3=6\\nb. x+4 is not a proposition\\nc. What time is it?",
+        "max_score": 6,
+        "standard_answer": "a. This is a proposition and it is False.\\nb. It is a proposition. True.\\nc. It is not a proposition since it is a question and cannot determine true or false.",
+        "question_type": "short_answer",
+        "answer_key_points": [
+          "Correctly identify '2+3=6' as a proposition and state it is False",
+          "Correctly identify 'x+4 is not a proposition' as a proposition and state it is True",
+          "Correctly identify 'What time is it?' as not a proposition because it is a question"
+        ],
+        "banded_criteria": [
+          {
+            "points": 6,
+            "description": "Correctly identifies proposition status and truth value for all three sub-parts (a, b, c)",
+            "id": "q3_banded_0"
+          },
+          {
+            "points": 3,
+            "description": "Correctly identifies proposition status and truth value for two of the three sub-parts",
+            "id": "q3_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect identification or missing answers for all sub-parts",
+            "id": "q3_banded_2"
+          }
+        ],
+        "learning_objectives": [
+          "Correctly identify '2+3=6' as a proposition and state it is False",
+          "Correctly identify 'x+4 is not a proposition' as a proposition and state it is True",
+          "Correctly identify 'What time is it?' as not a proposition because it is a question"
+        ],
+        "grading_criteria": [
+          {
+            "points": 6,
+            "description": "Correctly identifies proposition status and truth value for all three sub-parts (a, b, c)",
+            "id": "q3_banded_0"
+          },
+          {
+            "points": 3,
+            "description": "Correctly identifies proposition status and truth value for two of the three sub-parts",
+            "id": "q3_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect identification or missing answers for all sub-parts",
+            "id": "q3_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q3_r1",
+            "description": "Missing or incorrect key point: Correctly identify '2+3=6' as a proposition and state it is False",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q3_r2",
+            "description": "Missing or incorrect key point: Correctly identify 'x+4 is not a proposition' as a proposition and state it is True",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q3_r3",
+            "description": "Missing or incorrect key point: Correctly identify 'What time is it?' as not a proposition because it is a question",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q3_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q3_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 1.8,
+        "llm_mode_recommendation": "banded",
+        "mode_recommendation": "banded",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Open-ended reasoning question; banded scoring is recommended.",
+        "selected_scoring_mode": "banded",
+        "scoring_mode": "banded"
+      },
+      {
+        "question_id": "q4",
+        "title": "Question 4: Create the truth table for b →¬a",
+        "question_text": "4. (10 points) Create the truth table for b →¬a",
+        "max_score": 10,
+        "standard_answer": "Columns: a, b, ¬a, b → ¬a | Row 1: T, T, F, F | Row 2: T, F, F, T | Row 3: F, T, T, T | Row 4: F, F, T, T",
+        "question_type": "truth_table",
+        "answer_key_points": [
+          "Correctly compute the column for ¬a",
+          "Correctly compute the column for b → ¬a"
+        ],
+        "banded_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete truth table with all rows and columns matching the standard answer.",
+            "id": "q4_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct: Correct input columns and ¬a column, but errors in the final implication column.",
+            "id": "q4_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing: Major errors in logic or missing rows/columns.",
+            "id": "q4_banded_2"
+          }
+        ],
+        "table_meta": {
+          "columns": [
+            "a",
+            "b",
+            "¬a",
+            "b → ¬a"
+          ],
+          "row_labels": null,
+          "input_columns": [
+            "a",
+            "b"
+          ],
+          "rule_column_mapping": {
+            "q4_r1": "¬a",
+            "q4_r2": "b → ¬a"
+          },
+          "match_strategy": "column_name"
+        },
+        "learning_objectives": [
+          "Correctly compute the column for ¬a",
+          "Correctly compute the column for b → ¬a"
+        ],
+        "grading_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete truth table with all rows and columns matching the standard answer.",
+            "id": "q4_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct: Correct input columns and ¬a column, but errors in the final implication column.",
+            "id": "q4_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing: Major errors in logic or missing rows/columns.",
+            "id": "q4_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q4_r1",
+            "description": "Missing or incorrect key point: Correctly compute the column for ¬a",
+            "deduction": 5,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q4_r2",
+            "description": "Missing or incorrect key point: Correctly compute the column for b → ¬a",
+            "deduction": 5,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q4_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q4_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 2,
+        "llm_mode_recommendation": "deductive",
+        "mode_recommendation": "deductive",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Structured answer with enumerable errors; deductive scoring is recommended.",
+        "selected_scoring_mode": "deductive",
+        "scoring_mode": "deductive"
+      },
+      {
+        "question_id": "q5",
+        "title": "Question 5: Proof (p ∧ q) → r ≡ p → (q → r)",
+        "question_text": "5. (10 points) Proof (p ∧q) →r \\equiv p →(q →r)",
+        "max_score": 10,
+        "standard_answer": "LHS ≡ (p ∧ q) → r [Def of →] | ¬(p ∧ q) ∨ r [¬(a ∧ b) ≡ ¬a ∨ ¬b] | (¬p ∨ ¬q) ∨ r [(a ∨ b) ∨ c ≡ a ∨ (b ∨ c)] | ¬p ∨ (¬q ∨ r) [Def of →] | ¬p ∨ (q → r) [Def of →] | p → (q → r) | ≡ RHS",
+        "question_type": "short_answer",
+        "answer_key_points": [
+          "Correctly apply the definition of implication to the LHS",
+          "Correctly apply De Morgan's Law to negate the conjunction",
+          "Correctly apply the associative law of disjunction",
+          "Correctly apply the definition of implication to the inner term",
+          "Correctly apply the definition of implication to the outer term to reach the RHS"
+        ],
+        "banded_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete proof with all logical steps and reasons",
+            "id": "q5_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct proof with some missing steps or incorrect reasons",
+            "id": "q5_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing proof",
+            "id": "q5_banded_2"
+          }
+        ],
+        "learning_objectives": [
+          "Correctly apply the definition of implication to the LHS",
+          "Correctly apply De Morgan's Law to negate the conjunction",
+          "Correctly apply the associative law of disjunction"
+        ],
+        "grading_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete proof with all logical steps and reasons",
+            "id": "q5_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct proof with some missing steps or incorrect reasons",
+            "id": "q5_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing proof",
+            "id": "q5_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q5_r1",
+            "description": "Missing or incorrect key point: Correctly apply the definition of implication to the LHS",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q5_r2",
+            "description": "Missing or incorrect key point: Correctly apply De Morgan's Law to negate the conjunction",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q5_r3",
+            "description": "Missing or incorrect key point: Correctly apply the associative law of disjunction",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q5_r4",
+            "description": "Missing or incorrect key point: Correctly apply the definition of implication to the inner term",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q5_r5",
+            "description": "Missing or incorrect key point: Correctly apply the definition of implication to the outer term to reach the RHS",
+            "deduction": 2,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q5_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q5_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 2,
+        "llm_mode_recommendation": "banded",
+        "mode_recommendation": "banded",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Open-ended reasoning question; banded scoring is recommended.",
+        "selected_scoring_mode": "banded",
+        "scoring_mode": "banded"
+      },
+      {
+        "question_id": "q6",
+        "title": "Question 6: Translate English to existential quantification",
+        "question_text": "6. (10 points) Translate English to existential quantification: There exists an integer whose square equals 16.",
+        "max_score": 10,
+        "standard_answer": "∃x ∈ ℤ (x² = 16)",
+        "question_type": "short_answer",
+        "answer_key_points": [
+          "Correctly identifies the existential quantifier (∃)",
+          "Correctly specifies the domain as integers (ℤ)",
+          "Correctly formulates the condition (x² = 16)"
+        ],
+        "banded_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete: Includes existential quantifier, integer domain, and correct equation.",
+            "id": "q6_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct: Missing domain or incorrect quantifier but has correct equation structure.",
+            "id": "q6_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing: Wrong quantifier, wrong domain, or missing equation.",
+            "id": "q6_banded_2"
+          }
+        ],
+        "learning_objectives": [
+          "Correctly identifies the existential quantifier (∃)",
+          "Correctly specifies the domain as integers (ℤ)",
+          "Correctly formulates the condition (x² = 16)"
+        ],
+        "grading_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete: Includes existential quantifier, integer domain, and correct equation.",
+            "id": "q6_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct: Missing domain or incorrect quantifier but has correct equation structure.",
+            "id": "q6_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing: Wrong quantifier, wrong domain, or missing equation.",
+            "id": "q6_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q6_r1",
+            "description": "Missing or incorrect key point: Correctly identifies the existential quantifier (∃)",
+            "deduction": 3.33,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q6_r2",
+            "description": "Missing or incorrect key point: Correctly specifies the domain as integers (ℤ)",
+            "deduction": 3.33,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q6_r3",
+            "description": "Missing or incorrect key point: Correctly formulates the condition (x² = 16)",
+            "deduction": 3.33,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q6_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q6_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 2,
+        "llm_mode_recommendation": "banded",
+        "mode_recommendation": "banded",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Open-ended reasoning question; banded scoring is recommended.",
+        "selected_scoring_mode": "banded",
+        "scoring_mode": "banded"
+      },
+      {
+        "question_id": "q7",
+        "title": "Question 7: Translate English to existential quantification",
+        "question_text": "7. (10 points) Translate English to existential quantification:\\nFor every real number x, if x > 2x, then x^2 > x^2 > 4\n\\forall x \\\\in \\\\mathbb{R} (x > 2x \\→x^2 > 4)",
+        "max_score": 10,
+        "standard_answer": "$\n\\forall x \\in \\mathbb{R} (x > 2x \\to x^2 > 4)$",
+        "question_type": "short_answer",
+        "answer_key_points": [
+          "Correctly identifies the universal quantifier for 'For every real number'",
+          "Correctly translates the conditional statement 'if x > 2x, then x^2 > 4' into logical implication"
+        ],
+        "banded_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete translation of the logical statement",
+            "id": "q7_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct translation with minor errors in quantifiers or implication",
+            "id": "q7_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing translation",
+            "id": "q7_banded_2"
+          }
+        ],
+        "learning_objectives": [
+          "Correctly identifies the universal quantifier for 'For every real number'",
+          "Correctly translates the conditional statement 'if x > 2x, then x^2 > 4' into logical implication"
+        ],
+        "grading_criteria": [
+          {
+            "points": 10,
+            "description": "Correct and complete translation of the logical statement",
+            "id": "q7_banded_0"
+          },
+          {
+            "points": 5,
+            "description": "Partially correct translation with minor errors in quantifiers or implication",
+            "id": "q7_banded_1"
+          },
+          {
+            "points": 0,
+            "description": "Incorrect or missing translation",
+            "id": "q7_banded_2"
+          }
+        ],
+        "deduction_policy": {
+          "start_from_max": true,
+          "min_score": 0,
+          "allow_double_deduction": false
+        },
+        "deduction_rules": [
+          {
+            "id": "q7_r1",
+            "description": "Missing or incorrect key point: Correctly identifies the universal quantifier for 'For every real number'",
+            "deduction": 5,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          },
+          {
+            "id": "q7_r2",
+            "description": "Missing or incorrect key point: Correctly translates the conditional statement 'if x > 2x, then x^2 > 4' into logical implication",
+            "deduction": 5,
+            "category": "key_point",
+            "mutually_exclusive_with": []
+          }
+        ],
+        "micro_deduction_rules": [
+          {
+            "id": "q7_md1",
+            "description": "Notation or formatting error",
+            "deduction": 0.25,
+            "category": "minor"
+          },
+          {
+            "id": "q7_md2",
+            "description": "Arithmetic or copying slip",
+            "deduction": 0.25,
+            "category": "minor"
+          }
+        ],
+        "micro_deduction_cap": 2,
+        "llm_mode_recommendation": "banded",
+        "mode_recommendation": "banded",
+        "micro_deduction_enabled": true,
+        "mode_confidence": 0.8,
+        "mode_reason": "Open-ended reasoning question; banded scoring is recommended.",
+        "selected_scoring_mode": "banded",
+        "scoring_mode": "banded"
+      }
+    ],
+    "total_max_score": 50,
+    "pages_per_student": 2,
+    "question_regions": [
+      {
+        "question_id": "q1",
+        "page": 1,
+        "bbox": [
+          0,
+          0.0916,
+          1,
+          0.2667
+        ]
+      },
+      {
+        "question_id": "q2",
+        "page": 1,
+        "bbox": [
+          0,
+          0.2667,
+          1,
+          0.412
+        ]
+      },
+      {
+        "question_id": "q3",
+        "page": 1,
+        "bbox": [
+          0,
+          0.412,
+          1,
+          0.7343
+        ]
+      },
+      {
+        "question_id": "q4",
+        "page": 1,
+        "bbox": [
+          0,
+          0.7343,
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "q5",
+        "page": 2,
+        "bbox": [
+          0,
+          0.092,
+          1,
+          0.5737
+        ]
+      },
+      {
+        "question_id": "q6",
+        "page": 2,
+        "bbox": [
+          0,
+          0.5737,
+          1,
+          0.7719
+        ]
+      },
+      {
+        "question_id": "q7",
+        "page": 2,
+        "bbox": [
+          0,
+          0.7719,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "created_at": "2026-03-27T06:29:23.334225",
+  "updated_at": "2026-03-27T06:29:23.334225"
+}

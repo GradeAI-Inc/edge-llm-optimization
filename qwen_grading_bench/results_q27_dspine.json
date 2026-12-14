@@ -1,0 +1,1889 @@
+{
+ "model": "qwen27b",
+ "tag": "q27_dspine",
+ "started": "2026-11-10T21:25:51",
+ "students": {
+  "Alex Placeholderson": {
+   "transcript": "Name: Alex Placeholderson\nStudent ID: 880100101\n\n## Q1\nΣ_{i=1}^{4} 4i = 4·1 + 4·2 + 4·3 + 4·4\n= 4 + 8 + 12 + 16\n\n## Q2\nΣ_{i=0}^{3} y + i\n\n## Q3\na. Yes, False\nb. Yes, True\nc. No\n\n## Q4\n| a | b | ¬a | ¬b | ¬b ∨ ¬a |\n|---|---|----|----|---------|\n| T | T | F  | F  | F       |\n| T | F | F  | T  | T       |\n| F | T | T  | F  | T       |\n| F | F | T  | T  | T       |\n\nName:\nStudent ID:\n\n## Q5\n(p ∧ q) → r ≡ ¬(p ∧ q) ∨ r    a→b ≡ ¬a ∨ b\n= ¬p ∨ ¬q ∨ r    De Morgan\n= ¬p ∨ (¬q ∨ r)    ← ¬a ∨ b ≡ a → b\n= ¬p ∨ (q → r)\n= p → (q → r)\n\n## Q6\nA: all integers\n∃x ∈ A, x² = 16\n\n## Q7\nℝ: all real numbers where x > 2x\n∀x ∈ ℝ, x² > x² > 4",
+   "ocr_page_secs": [
+    42.9,
+    29.9
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation index range from 1 to 4 and writes all four terms 4·1, 4·2, 4·3, and 4·4. The additional arithmetic simplification is correct and does not introduce an error."
+      },
+      "secs": 14.2,
+      "completion_tokens": 186,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1.9,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q2_md1"
+       ],
+       "rationale": "The student correctly uses indices i=0 to 3 and the summand y+i, but missing parentheses make the summation scope ambiguous, so only a minor notation deduction applies."
+      },
+      "secs": 78.4,
+      "completion_tokens": 1287,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies a as a false proposition, b as a true proposition per the rubric, and c as not a proposition. The brief 'No' for c satisfies the required identification."
+      },
+      "secs": 113.0,
+      "completion_tokens": 1750,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's ¬a column is correct, and the final column values match b → ¬a because they computed the equivalent form ¬b ∨ ¬a."
+      },
+      "secs": 42.2,
+      "completion_tokens": 644,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.5,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The proof is logically valid and reaches the correct conclusion, but some transitions lack explicit justifications and the implication-law justification is placed ambiguously."
+      },
+      "secs": 174.5,
+      "completion_tokens": 2791,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses an existential quantifier, defines A as all integers, and states the predicate x² = 16. This is equivalent to the reference solution."
+      },
+      "secs": 17.3,
+      "completion_tokens": 208,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 4.5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md2"
+       ],
+       "rationale": "The student correctly uses the universal quantifier over ℝ, but fails to express the required implication and instead writes the uncorrected impossible statement x² > x² > 4. This is a missing/wrong connective, so q7_r2 and q7_md2 apply."
+      },
+      "secs": 780.4,
+      "completion_tokens": 814,
+      "attempts": 2
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation range and writes the four required terms. The additional arithmetic is correct and equivalent notation is acceptable."
+      },
+      "secs": 306.4,
+      "completion_tokens": 213,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1.9,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q2_md1"
+       ],
+       "rationale": "The student correctly uses indices i=0 to 3 and the term y+i, but the summation term is not clearly enclosed in parentheses. This is a minor notation/formatting issue only."
+      },
+      "secs": 341.5,
+      "completion_tokens": 717,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies a as a false proposition, b as a true proposition, and c as not a proposition."
+      },
+      "secs": 387.5,
+      "completion_tokens": 1417,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's table has the correct values for a, b, and ¬a, and the final column ¬b ∨ ¬a is logically equivalent to b → ¬a with all four rows correct."
+      },
+      "secs": 303.8,
+      "completion_tokens": 471,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.0,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md1",
+        "q5_md2"
+       ],
+       "rationale": "The derivation is logically complete and reaches the correct equivalence,! the associativity step is mislabeled with the implication law and the final conversion to p → (q → r) lacks an explicit justification."
+      },
+      "secs": 463.6,
+      "completion_tokens": 3378,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses an existential quantifier, defines the domain A as all integers, and states the predicate x² = 16, which is equivalent to the reference solution."
+      },
+      "secs": 269.3,
+      "completion_tokens": 397,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 4.5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md2"
+       ],
+       "rationale": "The student correctly uses a universal quantifier over ℝ, but omits the required implication and writes the incorrect chained consequent x² > x² > 4. This fails the implication-structure key point and also incurs the missing-connective micro-deduction."
+      },
+      "secs": 435.1,
+      "completion_tokens": 2502,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Jinyue Song": {
+   "transcript": "```\nName: Jinyue Song\nStudent ID: 917840803\n\n## Q1\nΣ_{i=1}^{4} 4i = 4, 8, 12, 16\n\n## Q2\nΣ_{i=0}^{3} y+i\n\n## Q3\na. Proposition\n   FALSE\nb. Proposition\n   TRUE\nc. Not a proposition\n\n## Q4\n(¬b ∨ ¬a)\n\n| a | b | ¬a | ¬b | b → ¬a |\n|---|---|----|----|--------|\n| T | T | F  | F  | F      |\n| T | F | F  | T  | T      |\n| F | T | T  | F  | T      |\n| F | F | T  | T  | T      |\n```\n\nName: Jinyue Song\nStudent ID: 917840803\n\n## Q5\np → (q → r)\np → (¬q ∨ r)\n¬p ∨ (¬q ∨ r)\n(¬p ∨ ¬q) ∨ r\n(p → ¬q) ∨ r\n¬(p → ¬q) → r\n(p ∧ q) → r\n\na → b ≡ ¬a ∨ b\na → b ≡ ¬a ∨ b\na ∨ (b ∨ c) ≡ (a ∨ b) ∨ c\na → b ≡ ¬a ∨ b\na → b ≡ ¬a ∨ b\n¬(p → ¬q) ≡ (p ∧ q)\n\n## Q6\n∃x ∈ x² = 16\n\n## Q7\n∀x ∈ x > 2x → x² > x² > 4",
+   "ocr_page_secs": [
+    59.0,
+    45.3
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 1.9,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q1_md1"
+       ],
+       "rationale": "The student correctly uses the range i=1 to 4 and lists the four corresponding evaluated terms, but presents them as a comma-separated list rather than an explicit summation expansion, which is a minor notation/formatting issue."
+      },
+      "secs": 580.3,
+      "completion_tokens": 2663,
+      "attempts": 2
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the index range i=0 to 3 and the general term y+i, which is equivalent to the reference summand (y+i)."
+      },
+      "secs": 91.0,
+      "completion_tokens": 1358,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies part a as a proposition that is false, part b as a proposition that is true, and part c as not a proposition."
+      },
+      "secs": 129.8,
+      "completion_tokens": 1984,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's ¬a and b → ¬a columns match the correct truth table for all four rows. The extra ¬b column and equivalent expression do not affect correctness."
+      },
+      "secs": 61.8,
+      "completion_tokens": 461,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.5,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The proof is valid and mostly complete, but the step from (p → ¬q) ∨ r to ¬(p → ¬q) → r implicitly uses double negation, which is not justified. This is a small gap rather than a fundamental error."
+      },
+      "secs": 1054.2,
+      "completion_tokens": 2422,
+      "attempts": 2
+     },
+     "q6": {
+      "score": 6.17,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [
+        "q6_md1"
+       ],
+       "rationale": "The answer includes the existential quantifier and the predicate x² = 16, but it does not specify the integer domain. The use of ∈ without a proper domain set makes the domain notation incorrect."
+      },
+      "secs": 116.5,
+      "completion_tokens": 981,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The answer uses a universal quantifier but does not clearly specify the real-number domain, and it preserves the impossible chained consequent x² > x² > 4 instead of the required x² > 4."
+      },
+      "secs": 286.9,
+      "completion_tokens": 3289,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q1_md!"
+       ],
+       "rationale": "The student correctly identifies the index range and the four evaluated summands, but presents them as a comma-separated list rather than an expanded sum with plus signs."
+      },
+      "secs": 574.5,
+      "completion_tokens": 5682,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the summation bounds i=0 to i=3 and the general term y+i, satisfying both required key points."
+      },
+      "secs": 300.5,
+      "completion_tokens": 1028,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies a as a false proposition, b as a true proposition, and c as not a proposition; the only issue is omitting the explicit reason that c is a question."
+      },
+      "secs": 320.6,
+      "completion_tokens": 1857,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's required columns for ¬a and b → ¬a are all correct for all four rows. The extra ¬b column and equivalent formula do not affect the correctness of the requested truth table."
+      },
+      "secs": 229.9,
+      "completion_tokens": 326,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 10,
+      "raw": {
+       "band": "q5_banded_0",
+       "micro_deductions": [],
+       "rationale": "The student gives a valid chain of equivalences from the right-hand side to the left-hand side, and each transition is supported by an appropriate logical equivalence. The proof is fully correct! complete."
+      },
+      "secs": 651.5,
+      "completion_tokens": 7231,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 6.17,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [
+        "q6_md1"
+       ],
+       "rationale": "The student used the existential quantifier and the predicate x² = 16, but did not correctly specify the domain as integers. The use of ∈ without a proper domain is an incorrect domain symbol."
+      },
+      "secs": 292.1,
+      "completion_tokens": 942,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student uses a universal quantifier but omits the real-number domain, and the consequent is the impossible chained inequality x² > x² > 4 rather than x² > 4."
+      },
+      "secs": 343.9,
+      "completion_tokens": 2031,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Sam Mockstudent": {
+   "transcript": "```\nName: Sam Mockstudent\nStudent ID: 880100102\n\n## Q1\nΣ_{i=1}^{4} 4i = 4, 8, 12, 16\n\n## Q2\nΣ_{i=0}^{3} y+i\n\n## Q3\na. Proposition\n   FALSE\nb. Proposition\n   TRUE\nc. Not a proposition\n\n## Q4\n(¬b ∨ ¬a)\n\n| a | b | ¬a | ¬b | b → ¬a |\n|---|---|----|----|--------|\n| T | T | F  | F  | F      |\n| T | F | F  | T  | T      |\n| F | T | T  | F  | T      |\n| F | F | T  | T  | T      |\n```\n\nName: Sam Mockstudent\nStudent ID: 880100102\n\n## Q5\np → (q → r)\np → (¬q ∨ r)\n¬p ∨ (¬q ∨ r)\n(¬p ∨ ¬q) ∨ r\n(p → ¬q) ∨ r\n¬(p → ¬q) → r\n(p ∧ q) → r\n\na → b ≡ ¬a ∨ b\na → b ≡ ¬a ∨ b\na ∨ (b ∨ c) ≡ (a ∨ b) ∨ c\na → b ≡ ¬a ∨ b\na → b ≡ ¬a ∨ b\n¬(p → ¬q) ≡ (p ∧ q)\n\n## Q6\n∃x ∈ x² = 16\n\n## Q7\n∀x ∈ x > 2x → x² > x² > 4",
+   "ocr_page_secs": [
+    50.9,
+    32.0
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q1_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly keeps the summation range i=1 to 4, but does not write the expansion as the four substituted terms 4*1, 4*2, 4*3, and 4*4; instead lists evaluated values separated by commas."
+      },
+      "secs": 212.7,
+      "completion_tokens": 2083,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation limits i=0 to i=3 and the general term y+i, so both key points are present."
+      },
+      "secs": 254.9,
+      "completion_tokens": 2274,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three items as proposition status and truth values, but does not explain that 'What time is it?' is not a proposition because it is a question, a minor omission."
+      },
+      "secs": 146.7,
+      "completion_tokens": 515,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's required ¬a and b → ¬a columns are correct for all four rows. The extra ¬b column and equivalent expression do not affect correctness under the rubric."
+      },
+      "secs": 135.8,
+      "completion_tokens": 580,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 10,
+      "raw": {
+       "band": "q5_banded_0",
+       "micro_deductions": [],
+       "rationale": "The student gives a valid alternative proof by transforming the right-hand side to the left-hand side using correct equivalences. All key steps are present and justified, including the final equivalence ¬(p → ¬q) ≡ p ∧ q."
+      },
+      "secs": 244.1,
+      "completion_tokens": 2340,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 6.17,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [
+        "q6_md1"
+       ],
+       "rationale": "The student includes the existential quantifier and the predicate x² = 16, but does not specify the integer domain and misuses the membership symbol in place of a proper domain."
+      },
+      "secs": 254.2,
+      "completion_tokens": 1829,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student uses a universal quantifier but does not clearly specify the real-number domain, and the consequent is the erroneous chained inequality x² > x² > 4 rather than x² > 4."
+      },
+      "secs": 815.4,
+      "completion_tokens": 9806,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q1_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student identifies the correct index range, but gives the evaluated values 4, 8, 12, 16 rather than the required expanded terms 4*1 + 4*2 + 4*3 + 4*4."
+      },
+      "secs": 589.6,
+      "completion_tokens": 5879,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation indices i=0 to 3 and uses the general term y+i, which is an acceptable equivalent form of the reference solution."
+      },
+      "secs": 337.6,
+      "completion_tokens": 1214,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three items' proposition status and truth values where required, but does not explicitly explain that 'What time is it?' is not a proposition because it is a question."
+      },
+      "secs": 361.8,
+      "completion_tokens": 1401,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's required ¬a and b → ¬a columns are correct for all four rows. The extra ¬b column and equivalent formula do not introduce any errors."
+      },
+      "secs": 340.7,
+      "completion_tokens": 602,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.5,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The proof is mostly correct and reaches the target equivalence, but the step from (p → ¬q) ∨ r to ¬(p → ¬q) → r omits an explicit double-negation/substitution justification. This is a minor gap rather than a fundamental flaw."
+      },
+      "secs": 420.2,
+      "completion_tokens": 2792,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 6.17,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [
+        "q6_md1"
+       ],
+       "rationale": "The student uses the existential quantifier and includes the predicate x² = 16, but does not specify the integer domain ℤ. The use of ∈ in place of a proper domain restriction is an incorrect domain symbol."
+      },
+      "secs": 301.9,
+      "completion_tokens": 705,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student uses a universal quantifier but does not correctly specify the real-number domain, and the consequent is written as x² > x² > 4 instead of the required x² > 4."
+      },
+      "secs": 426.5,
+      "completion_tokens": 2894,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Pat Synthdata": {
+   "transcript": "Name: Pat Synthdata\nStudent ID: 880100103\n\n## Q1\nΣ_{i=1}^{4} 4i = 4 + 8 + 12 + 16\n\n## Q2\nΣ_{i=0}^{3} y + 0\n\n## Q3\na. propositions F\nb. propositions T\nc. Not proposition\n\n## Q4\n| a | b | ¬a | b → ¬a | |\n|---|---|---|---|---|\n| T | T | F | F | |\n| T | F | F | T | |\n| F | T | T | T | |\n| F | F | T | T | |\n\nName: Pat Synthdata\nStudent ID: 880100103\n\n## Q5\n~~p∧q~~\n| p | q | p∧q | r | (p∧q)→r | q→r | p→(q→r) |\n|---|---|---|---|---|---|---|\n| T | T | T | T | T | T | T |\n| T | F | F | F | ~~F~~T | F | T |\n| F | T | F | T | ~~F~~F | T | F |\n| F | F | T | F | ~~F~~F | T | F |\n\n(p∧q)→r ≡ p→(q→r)\n\n## Q6\n∃ x∈ℕ, x² = 16\n\n## Q7\n∀ x = ℝ, x > 2x → x² > x² > 4",
+   "ocr_page_secs": [
+    48.5,
+    37.7
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly expanded the summation over i=1 to 4 and gave the four corresponding terms, albeit evaluated as 4, 8, 12, and 16. This is an equivalent valid expansion, so no deductions apply."
+      },
+      "secs": 193.5,
+      "completion_tokens": 367,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q2_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The summation limits i=0 to 3 are correct, but the summand is written as y+0 rather than the required general term y+i."
+      },
+      "secs": 532.5,
+      "completion_tokens": 4902,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies a and b as propositions with the correct truth values, and correctly says c is not a proposition, but omits the reason that it is a question."
+      },
+      "secs": 327.4,
+      "completion_tokens": 1491,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table for b → ¬a matches the reference solution exactly for all rows and columns."
+      },
+      "secs": 262.1,
+      "completion_tokens": 216,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 0.0,
+      "raw": {
+       "band": "q5_banded_3",
+       "micro_deductions": [],
+       "rationale": "The student attempted a truth-table proof but the table is incomplete and contains multiple incorrect evaluations, so it does not establish the equivalence."
+      },
+      "secs": 365.4,
+      "completion_tokens": 1883,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 6.67,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses an existential quantifier and the predicate x² = 16, but specifies the domain as natural numbers (ℕ) instead of integers (ℤ)."
+      },
+      "secs": 333.7,
+      "completion_tokens": 1077,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 4.5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md1"
+       ],
+       "rationale": "The student used the universal quantifier and real domain but with an incorrect domain symbol, and the consequent remains x² > x² > 4 rather than the required x² > 4, making the implication structure incorrect."
+      },
+      "secs": 429.5,
+      "completion_tokens": 2426,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly retains the index range i = 1 to 4 and lists the four corresponding terms. The evaluated form 4 + 8 + 12 + 16 is equivalent to 4*1 + 4*2 + 4*3 + 4*4, so no deduction applies."
+      },
+      "secs": 461.0,
+      "completion_tokens": 3852,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q2_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The summation limits i=0 to 3 are correct, but the summand is y+0 instead of y+i, so the general term is incorrect."
+      },
+      "secs": 336.4,
+      "completion_tokens": 1040,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies a and b as propositions with the correct truth values and identifies c as not a proposition, but omits the reason that c is not a proposition because it is a question."
+      },
+      "secs": 411.5,
+      "completion_tokens": 2313,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table for b → ¬a matches the reference solution in all rows and columns."
+      },
+      "secs": 334.3,
+      "completion_tokens": 231,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 4,
+      "raw": {
+       "band": "q5_banded_2",
+       "micro_deductions": [],
+       "rationale": "The student attempted a valid alternative truth-table proof and included the relevant columns, but several truth values are incorrect, so the derivation is not fully valid. This is partially correct with significant errors rather than a complete or mostly correct proof."
+      },
+      "secs": 461.2,
+      "completion_tokens": 2140,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 6.17,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [
+        "q6_md1"
+       ],
+       "rationale": "The student correctly used an existential quantifier and the predicate x² = 16, but specified the domain as natural numbers instead of integers. This warrants the domain key-point deduction and the incorrect domain symbol micro-deduction."
+      },
+      "secs": 363.1,
+      "completion_tokens": 242,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 4.5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md1"
+       ],
+       "rationale": "The student used a universal quantifier over the real! but used an incorrect domain symbol and did not correct the consequent to x^2 > 4, leaving the invalid chained inequality x^2 > x^2 > 4."
+      },
+      "secs": 507.7,
+      "completion_tokens": 2224,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Jordan Testaccount": {
+   "transcript": "Name: Jordan Testaccount\nStudent ID: 880100104\n\n## Q1\nΣ_{i=1}^{4} 4i = 4(1) + 4(2) + 4(3) + 4(4)\n= 4 + 8 + 12 + 16\n12 + 28\n= 40\n\n## Q2\ny + y + 1 + y + 2\nΣ_{i=0}^{3} y + i = y + 3\n\n## Q3\na. Proposition, False\n\nb. Proposition, true\n\nc. Not a proposition.\n\n| a | b | a → b |\n|---|---|---|\n| T | T | T |\n| T | F | F |\n| F | T | T |\n| F | F | T |\n\n## Q4\n| a | b | ¬a | b → ¬a | |\n|---|---|---|---|---|\n| T | T | F | F | |\n| T | F | F | T | |\n| F | T | T | T | |\n| F | F | T | T | |\n\nName: Jordan Testacount\nStudent ID: 880100104\n\n## Q5\n| Statement | Reason |\n| :--- | :--- |\n| (p ∧ q) → r | Def. of →, a → b ≡ ¬a ∨ b |\n| ¬(p ∧ q) ∨ r | De Morgan's Law ¬(a ∧ b) ≡ ¬a ∨ ¬b |\n| (¬p ∨ ¬q) ∨ r | |\n| | |\n| ¬p ∨ (¬q ∨ r) | Commutative Law a ∨ (b ∨ c) = (a ∨ b) ∨ c |\n| ¬p ∨ (q → r) | Def. of → a → b ≡ ¬a ∨ b |\n| p → (q → r) | Def. of → a → b ≡ ¬a ∨ b |\n\n## Q6\n∃ x ∈ ℤ, x² = 16\n\n## Q7\nuniversal\n∀ x ∈ ℝ, (x > 2x) → (x² > x² > 4)",
+   "ocr_page_secs": [
+    53.0,
+    40.1
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly expands the summation over i=1 to 4 and writes all four terms, using equivalent notation."
+      },
+      "secs": 344.8,
+      "completion_tokens": 358,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1.8,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q2_md1",
+        "q2_md2"
+       ],
+       "rationale": "The student uses the correct limits i=0 to 3 and the intended general term y+i, but the summation notation is not properly parenthesized and the stray '= y+3' is a copying/arithmetic slip."
+      },
+      "secs": 506.4,
+      "completion_tokens": 2942,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three items' proposition status and truth values. The only issue is that part (c) omits the reason that it is a question."
+      },
+      "secs": 406.6,
+      "completion_tokens": 904,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table for b → ¬a matches the reference solution exactly for all rows and columns."
+      },
+      "secs": 339.0,
+      "completion_tokens": 126,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.0,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md1",
+        "q5_md2"
+       ],
+       "rationale": "The student includes all essential equivalence steps and reaches the correct result, but some justifications are missing or mislabeled, such as using De Morgan for the implication definition and calling associativity commutative. This makes the proof mostly correct rather than fully complete."
+      },
+      "secs": 523.0,
+      "completion_tokens": 3588,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's answer correctly uses an existential quantifier, specifies the integer domain, and states the predicate x² = 16. It is equivalent to the reference solution."
+      },
+      "secs": 371.3,
+      "completion_tokens": 153,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly used the universal quantifier over ℝ, but the consequent was written as x² > x² > 4 rather than x² > 4, so the implication structure is not fully correct."
+      },
+      "secs": 369.8,
+      "completion_tokens": 469,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation index range i=1 to 4 and writes all four equivalent terms as 4(1), 4(2), 4(3), and 4(4). The additional arithmetic is correct, so no deductions apply."
+      },
+      "secs": 382.8,
+      "completion_tokens": 558,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1.9,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q2_md2"
+       ],
+       "rationale": "The student uses the correct summation limits i=0 to 3 and the intended general term y+i, but the added equality to y+3 is an incorrect arithmetic/copying slip."
+      },
+      "secs": 627.8,
+      "completion_tokens": 4358,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three parts: a is a false proposition, b is a true proposition, and c is not a proposition. A minor deduction is applied for not explicitly stating that c is not a proposition because it is a question."
+      },
+      "secs": 434.7,
+      "completion_tokens": 1242,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table for b → ¬a matches the reference solution in all rows and columns."
+      },
+      "secs": 369.0,
+      "completion_tokens": 270,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.0,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md1",
+        "q5_md2"
+       ],
+       "rationale": "The derivation contains the correct core logical steps, but one step lacks a justification and the associativity step is mislabeled as the commutative law. These are minor reason/notation issues rather than a fundamental flaw."
+      },
+      "secs": 443.2,
+      "completion_tokens": 1592,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses an existential quantifier, specifies the integer domain, and states the predicate x² = 16. The comma notation is equivalent to the reference parentheses."
+      },
+      "secs": 385.1,
+      "completion_tokens": 162,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the universal quantifier over the real numbers, but the consequent is written as x² > x² > 4 rather than the required corrected x² > 4, so the implication key point is incorrect."
+      },
+      "secs": 409.8,
+      "completion_tokens": 694,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Riley Fictional": {
+   "transcript": "Name: Riley Fictional\nStudent ID: 880100105\n\n## Q1\nΣ_{i=1}^{4} 4i = 4 + 8 + 12 + 16\n\n## Q2\nΣ_{x=0}^{3} y + x\n\n## Q3\na. Yes, this is a proposition and it is false.\nb. Yes this is a proposition and it is true.\nc. No this is not a proposition.\n\n## Q4\n| a | b | ¬a | b → ¬a | |\n| :---: | :---: | :---: | :---: | :---: |\n| T | T | F | F | |\n| T | F | F | T | |\n| F | T | T | T | |\n| F | F | T | T | |\n\nName: Riley Fictional\nStudent ID: 8802100105\n\n## Q5\n~~(p ∧ q) → r is similar to p → q~~\n~~≡ ¬(p ∧ q) → r~~\n~~≡ ¬(¬p ∨ ¬q) → r~~\n~~≡ ¬(¬p ∨ ¬q) ∨ r~~\n~~De Morgan's Law~~\n~~p ∧ q ∨ r~~\n~~and rule~~\n~~So, the proof holds~~\n~~Since both~~\n~~sides reduced~~\n~~down are~~\n~~equivalent~~\n≡ p → (q → r)\n≡ ¬p ∨ ¬(q → r)\n≡ ¬p ∨ ¬(¬q ∨ r)\n≡ ¬(p ∨ q) ∨ r\n≡ ¬p ∧ ¬q ∨ r : ¬¬x = x\n≡ p ∧ q ∨ r\n~~(p ∧ q) → r ≡ p → (q → r)~~\n~~¬(p ∧ q) ∨ r~~\n~~De Morgan's Law~~\n~~¬p ∨ (¬q ∨ r)~~\n~~associative property~~\n~~¬p ∨ (r ∨ ¬q)~~\n~~¬p ∨ ¬q ∨ r~~\n~~p → (q → r)~~\n~~Equivalent~~\n\n## Q6\n(∃ x ∈ X, x² = 16)\n\n## Q7\n~~universal~~\n(∀ x, ((x > 2x) → (x² > x² > 4)))",
+   "ocr_page_secs": [
+    32.0,
+    56.9
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly expanded the summation over i=1 to 4 and provided the four corresponding terms in evaluated form, which is an equivalent valid expansion."
+      },
+      "secs": 374.0,
+      "completion_tokens": 563,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the summation limits 0 to 3 and the general term y+x, with x as an acceptable dummy index."
+      },
+      "secs": 465.5,
+      "completion_tokens": 2104,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three answers, but omits the explicit reason that 'What time is it?' is not a proposition because it is a question."
+      },
+      "secs": 377.8,
+      "completion_tokens": 781,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table for b → ¬a matches the reference solution exactly for all rows and columns. No deductions apply."
+      },
+      "secs": 365.7,
+      "completion_tokens": 244,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 0.0,
+      "raw": {
+       "band": "q5_banded_3",
+       "micro_deductions": [
+        "q5_md1",
+        "q5_md2"
+       ],
+       "rationale": "The un-crossed final derivation is fundamentally invalid, misapplying implication and De Morgan while citing ¬¬x=x for an unrelated step and leaving most transformations unjustified."
+      },
+      "secs": 872.6,
+      "completion_tokens": 8234,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 6.67,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The answer uses the correct existential quantifier and predicate, but specifies the domain as X instead of integers."
+      },
+      "secs": 565.0,
+      "completion_tokens": 3163,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student used the universal quantifier but omitted the real-number domain, and the consequent remains the impossible x² > x² > 4 instead of the corrected x² > 4."
+      },
+      "secs": 598.5,
+      "completion_tokens": 3349,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly expanded the sum over i=1 to 4 and wrote the four terms in equivalent simplified form. No deductions apply."
+      },
+      "secs": 398.8,
+      "completion_tokens": 478,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses starting index 0 and ending index 3, and the summand y+x is an equivalent general term to y+i."
+      },
+      "secs": 383.5,
+      "completion_tokens": 320,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q!_md2"
+       ],
+       "rationale": "The student correctly identifies all three cases, but part c omits the explicit reason that the statement is a question, which is a minor omission."
+      },
+      "secs": 411.8,
+      "completion_tokens": 740,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table matches the reference solution for all rows and columns. No deductions apply."
+      },
+      "secs": 348.2,
+      "completion_tokens": 195,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 3.0,
+      "raw": {
+       "band": "q5_banded_2",
+       "micro_deductions": [
+        "q5_md1",
+        "q5_md2"
+       ],
+       "rationale": "The final unstruck derivation is invalid, but some correct logical steps are present, making it partially correct. It also misapplies a! and leaves several steps unjustified."
+      },
+      "secs": 1088.5,
+      "completion_tokens": 4995,
+      "attempts": 2
+     },
+     "q6": {
+      "score": 6.17,
+      "raw": {
+       "deductions": [
+        "q6_r2"
+       ],
+       "micro_deductions": [
+        "q6_md1"
+       ],
+       "rationale": "The student correctly uses an existential quantifier and the predicate x² = 16, but specifies the domain as X instead of integers. This incorrect domain symbol triggers the domain deduction and micro-deduction."
+      },
+      "secs": 309.0,
+      "completion_tokens": 325,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student uses a universal quantifier but omits the real-number domain, and the consequent remains the impossible x^2 > x^2 > 4 instead of the corrected x^2 > 4."
+      },
+      "secs": 395.9,
+      "completion_tokens": 1795,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Morgan Sandboxuser": {
+   "transcript": "Name: Morgan Sandboxuser\nStudent ID: 880100106\n\n## Q1\n4 (1 + 2 + 3 + 4) = 40\n\n## Q2\nΣ_{i=0}^{3} (y + i)\n\n## Q3\na. Proposition: False\nb. Proposition: True\nc. Not a proposition\n\n## Q4\nb → ¬a ≡ ¬b ∨ ¬a\n\n| a | b | ¬a | ¬b | b → ¬a |\n| :---: | :---: | :---: | :---: | :---: |\n| T | T | F | F | F |\n| T | F | F | T | T |\n| F | T | T | F | T |\n| F | F | T | T | T |\n\nName: Morgan Sandboxwes\nStudent ID: \n\n## Q5\n| (p ∧ q) → r | a → b ≡ ¬a ∨ b |\n| :--- | :--- |\n| → ¬(p ∧ q) ∨ r | → De Morgan's law: ¬(a ∧ b) = ¬a ∨ ¬b |\n| → (¬p ∨ ¬q) ∨ r | → (a ∨ b) ∨ c ≡ a ∨ (b ∨ c) |\n| → ¬p ∨ (¬q ∨ r) | ∴ (p ∧ q) → r ≡ p → (q → r) |\n| → ¬p ∨ (¬q ∨ r) | a → b : ¬a ∨ b |\n| → p → (¬q ∨ r) | a → b : ¬a ∨ b |\n| → p → (q → r) | |\n| ↑ | |\n| ~~Reassociation~~ | |\n\n## Q6\n∃ x² = 16 , x is an integer\n\n## Q7\n∀x ∈ ℝ , x > 2x → x² > x² > 4",
+   "ocr_page_secs": [
+    46.1,
+    57.7
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's factored form 4(1+2+3+4)=40 is algebraically equivalent to the required expanded terms and correctly uses the index values 1 through 4. No deduction applies."
+      },
+      "secs": 476.6,
+      "completion_tokens": 1426,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's summation has the correct starting and ending indices and the correct general term."
+      },
+      "secs": 381.8,
+      "completion_tokens": 237,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three answers, but omits the brief reason that 'What time is it?' is not a proposition because it is a question."
+      },
+      "secs": 423.1,
+      "completion_tokens": 983,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's truth table for b → ¬a has all correct values for ¬a and b → ¬a, and the extra ¬b column/equivalence is valid."
+      },
+      "secs": 381.0,
+      "completion_tokens": 298,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 7,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [],
+       "rationale": "The student includes the core valid steps (implication expansion, De Morgan, associativity, regrouping, and re-introducing implications) and reaches the correct result, but the proof is messy with a premature conclusion and shifted/misaligned justifications, so it is mostly correct rather than fully polished."
+      },
+      "secs": 574.2,
+      "completion_tokens": 4138,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student includes the existential quantifier, specifies that x is an integer, and gives the correct predicate x² = 16. This is equivalent to ∃x ∈ ℤ (x² = 16), so no deductions apply."
+      },
+      "secs": 378.8,
+      "completion_tokens": 362,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses a universal quantifier over the real domain, but the consequent is written as x² > x² > 4 instead of the required x² > 4, so the implication structure is not correctly formulated."
+      },
+      "secs": 415.5,
+      "completion_tokens": 888,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's factored form 4(1+2+3+4) is an equivalent representation of the four substituted terms for i=1 to 4, and the computed total is correct."
+      },
+      "secs": 623.1,
+      "completion_tokens": 5959,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly used starting index i=0, ending index i=3, and the general term y+i."
+      },
+      "secs": 289.8,
+      "completion_tokens": 120,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies a as a false proposition, b as a true proposition, and c as not a proposition, satisfying all key points."
+      },
+      "secs": 342.5,
+      "completion_tokens": 1045,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's required ¬a and b → ¬a columns are correct for all four rows. The extra ¬b column does not affect the required truth table."
+      },
+      "secs": 285.9,
+      "completion_tokens": 534,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 7,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [],
+       "rationale": "The student! all key equivalence steps and cites the needed laws, but the justifications are awkwardly aligned and the proof contains a redundant line/conclusion placement, making it mostly correct rather than fully polished."
+      },
+      "secs": 615.1,
+      "completion_tokens": 6363,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's answer includes an existential quantifier, specifies that x is an integer, and states the predicate x² = 16, so all required key points are present."
+      },
+      "secs": 312.1,
+      "completion_tokens": 1646,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the universal quantifier over ℝ, but the consequent is written as the impossible chained inequality x² > x² > 4 instead of the corrected x² > 4, so the implication structure is not fully correct."
+      },
+      "secs": 282.0,
+      "completion_tokens": 639,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Casey Notarealperson": {
+   "transcript": "```\nName: Casey Notarealperson\nStudent ID: 880100107\n\n## Q1\nΣ_{i=1}^{4} 4i = 4(1) + 4(2) + 4(3) + 4(4)\n\n## Q2\nΣ_{i=0}^{4} y + i =\n\n## Q3\na. proposition, false\nb. proposition, true\nc. not a proposition\n\n## Q4\n| a | b | ¬a | b → ¬a | |\n|---|---|---|---|---|\n| T | T | T | T | |\n| T | F | F | T | |\n| F | T | F | F | |\n| F | F | T | F | |\n```\n\nName: Casey Notarealperson\nStudent ID: 880100107\n\n## Q5\np ∧ q\n\n## Q6\n[blank]\n\n## Q7\n[blank]",
+   "ocr_page_secs": [
+    56.7,
+    23.1
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation range i=1 to 4 and writes all four terms using equivalent notation."
+      },
+      "secs": 382.0,
+      "completion_tokens": 219,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q2_r1"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student used the correct summand y+i and correct lower limit i=0, but the upper limit should be 3 instead of 4, so the index key point is incorrect."
+      },
+      "secs": 495.4,
+      "completion_tokens": 2108,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies a as a false proposition, b as a true proposition, and c as not a proposition."
+      },
+      "secs": 367.3,
+      "completion_tokens": 655,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 3.25,
+      "raw": {
+       "deductions": [
+        "q4_r1_row1",
+        "q4_r1_row3",
+        "q4_r2_row1",
+        "q4_r2_row3",
+        "q4_r2_row4"
+       ],
+       "micro_deductions": [
+        "q4_md2"
+       ],
+       "rationale": "The ¬a column is wrong in rows 1 and 3, and the b → ¬a column is wrong in rows 1, 3, and 4. The final column is systematically computed incorrectly, so a column computation micro-deduction applies."
+      },
+      "secs": 1671.3,
+      "completion_tokens": 9756,
+      "attempts": 2
+     },
+     "q5": {
+      "score": 0.0,
+      "raw": {
+       "band": "q5_banded_3",
+       "micro_deductions": [],
+       "rationale": "The student's answer is only 'p ∧ q' and does not provide a proof of the equivalence. It is effectively missing/fundamentally incorrect."
+      },
+      "secs": 377.4,
+      "completion_tokens": 345,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 0.01,
+      "raw": {
+       "deductions": [
+        "q6_r1",
+        "q6_r2",
+        "q6_r3"
+       ],
+       "micro_deductions": [],
+       "rationale": "The answer is blank, so it omits the existential quantifier, the integer domain, and the predicate x² = 16."
+      },
+      "secs": 466.5,
+      "completion_tokens": 1759,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md2"
+       ],
+       "rationale": "The student's Q7 is blank, so it omits both the universal quantifier/domain and the required implication structure. The missing quantifier/connective also triggers the micro-deduction."
+      },
+      "secs": 402.8,
+      "completion_tokens": 883,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation index range from 1 to 4 and writes all four terms using equivalent notation."
+      },
+      "secs": 266.1,
+      "completion_tokens": 202,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q2_r1"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student used the correct starting index i=0 and general term y+i, but the ending index is i=4 instead of i=3. Therefore only the ending-index deduction applies."
+      },
+      "secs": 293.3,
+      "completion_tokens": 761,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three items, but part c omits the explicit reason that it is a question, which is a minor omission in condition."
+      },
+      "secs": 297.3,
+      "completion_tokens": 872,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 3.25,
+      "raw": {
+       "deductions": [
+        "q4_r1_row1",
+        "q4_r1_row3",
+        "q4_r2_row1",
+        "q4_r2_row3",
+        "q4_r2_row4"
+       ],
+       "micro_deductions": [
+        "q4_md2"
+       ],
+       "rationale": "The student's ¬a column is wrong in rows 1 and 3, and the b → ¬a column is wrong in rows 1, 3, and 4; the final column appears to have been computed as a rather than b → ¬a, so a column-computation micro-deduction applies."
+      },
+      "secs": 725.7,
+      "completion_tokens": 8115,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 0.0,
+      "raw": {
+       "band": "q5_banded_3",
+       "micro_deductions": [],
+       "rationale": "The student only wrote \"p ∧ q\" and did not attempt the required equivalence proof. The answer is missing and fundamentally incomplete."
+      },
+      "secs": 269.6,
+      "completion_tokens": 256,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q6_r1",
+        "q6_r2",
+        "q6_r3"
+       ],
+       "micro_deductions": [
+        "q6_md2"
+       ],
+       "rationale": "The Q6 answer is blank, so it omits the existential quantifier, integer domain, and predicate x² = 16. The missing quantifier also triggers the micro deduction."
+      },
+      "secs": 475.8,
+      "completion_tokens": 3388,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The Q7 answer is blank, so it omits both the universal quantifier/domain and the! implication structure."
+      },
+      "secs": 544.8,
+      "completion_tokens": 4468,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Quinn Sampleonly": {
+   "transcript": "```\nName: Quinn Sampleonly\nStudent ID: 880100108\n\n## Q1\nΣ_{i=1}^{4} 4i = 4×1 + 4×2 + 4×3 + 4×4\n= 4 + 8 + 12 + 16\n= 12 + 28\n= 40\n\n## Q2\nΣ_{i=0}^{3} y+i\n\n## Q3\na. Yes, it is proposition. False\nb. Yes, it is proposition. Truth.\nc. No, it isn't proposition.\n\n## Q4\n| a | b | ¬a | b→¬a | |\n|---|---|---|---|---|\n| T | T | F | F | |\n| T | F | F | T | |\n| F | T | T | T | |\n| F | F | T | F | |\n```\n\nName: Quinn Sampleonly\nStudent ID: 880100108\n\n## Q5\n¬(p ∧ q) ∨ r    a → b ≡ ¬a ∨ b\n(¬p ∨ ¬q) ∨ r    ¬(a ∧ b) ≡ ~~¬a ∧ ¬b~~ ¬a ∨ ¬b\n¬p ∨ ¬q ∨ r    (a ∨ b) ∨ c ≡ a ∨ b ∨ c\n~~¬p ∨ c~~\n¬p ∨ (¬q ∨ r)\n~~p.~~\np → (¬q ∨ r)    a → b ≡ ¬a ∨ b\np → (q → r)    a → b ≡ ¬a ∨ b\n\n## Q6\n∃ x ∈ integer, x² = 16.\n\n## Q7\n~~∃ x ∈ ℝ~~\n∀ x ∈ ℝ, ~~if~~ x > 2x, then x² > x² > 4",
+   "ocr_page_secs": [
+    56.9,
+    59.4
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation index range from 1 to 4 and explicitly writes all four terms 4×1, 4×2, 4×3, and 4×4, with no notation or arithmetic errors."
+      },
+      "secs": 398.1,
+      "completion_tokens": 412,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the summation limits i=0 to i=3 and the general term y+i, satisfying both key points; parentheses are not required for this equivalent notation."
+      },
+      "secs": 401.3,
+      "completion_tokens": 460,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.4,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md1",
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three cases, but uses imprecise terminology for the truth value in part b and omits the explicit reason that part c is not a proposition because it is a question."
+      },
+      "secs": 493.8,
+      "completion_tokens": 2035,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 8.75,
+      "raw": {
+       "deductions": [
+        "q4_r2_row4"
+       ],
+       "micro_deductions": [],
+       "rationale": "The ¬a column and the first three b→¬a values are correct. Only the last b→¬a value is wrong; it should be T when b is F and ¬a is T."
+      },
+      "secs": 423.0,
+      "completion_tokens": 1232,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.5,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The proof is mostly correct and reaches the right result, but one regrouping step lacks a justification. This fits the 'mostly correct' band with a minor missing reason."
+      },
+      "secs": 452.9,
+      "completion_tokens": 1610,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the existential quantifier, specifies the integer domain, and states the predicate x² = 16."
+      },
+      "secs": 348.3,
+      "completion_tokens": 130,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the universal quantifier and real-number domain, but the consequent is left as x² > x² > 4 instead of x² > 4, so the implication structure is not correctly formulated."
+      },
+      "secs": 433.3,
+      "completion_tokens": 1732,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies the summation range and writes all four terms, and the extra arithmetic is correct."
+      },
+      "secs": 246.3,
+      "completion_tokens": 521,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the summation from i=0 to i=3 with the general term y+i, which is an acceptable equivalent notation. No major or minor deductions apply."
+      },
+      "secs": 310.0,
+      "completion_tokens": 1112,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.4,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md1",
+        "q3_md2"
+       ],
+       "rationale": "The student correctly classifies all three items, but uses the imprecise term \"Truth\" instead of \"True\" for (b) and omits the reason that (c) is not a proposition because it is a question."
+      },
+      "secs": 499.1,
+      "completion_tokens": 3177,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 8.75,
+      "raw": {
+       "deductions": [
+        "q4_r2_row4"
+       ],
+       "micro_deductions": [],
+       "rationale": "The only incorrect value is b→¬a in row 4, which should be T when b is F and ¬a is T; the ¬a column and all other b→¬a entries are correct."
+      },
+      "secs": 849.8,
+      "completion_tokens": 8281,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 6.5,
+      "raw": {
+       "band": "q5_banded_1",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The derivation is mostly correct and reaches the target equivalence, but it omits the initial line (p ∧ q) → r and lacks a justification for the regrouping step to ¬p ∨ (¬q ∨ r)."
+      },
+      "secs": 474.0,
+      "completion_tokens": 1479,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses an existential quantifier, specifies the domain as integers, and writes the predicate x² = 16. The notation is equivalent to the reference solution."
+      },
+      "secs": 411.6,
+      "completion_tokens": 483,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 5,
+      "raw": {
+       "deductions": [
+        "q7_r2"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student correctly uses the universal quantifier with domain ℝ, but the consequent is written as x² > x² > 4 instead of the required x² > 4, making the implication's Q incorrect."
+      },
+      "secs": 587.8,
+      "completion_tokens": 3046,
+      "attempts": 1
+     }
+    }
+   ]
+  },
+  "Skyler Trainingrow": {
+   "transcript": "```\nName: Skyler Trainingraw\nStudent ID: 880100109\n\n## Q1\n4 + 8 + 12 + 16\n\n## Q2\nΣ_{i=0}^{4} y + i\n\n## Q3\na. proposition, F\nb. proposition, T\nc. not a proposition\n\n## Q4\n| a | b | ¬a | ¬b | ¬b ∨ ¬a |\n|---|---|----|----|---------|\n| T | T | F  | F  | F       |\n| T | F | F  | T  | T       |\n| F | T | T  | F  | T       |\n| F | F | T  | T  | T       |\n```\n\nName: Skyler Trainingrow\nStudent ID: 880100109\n\n## Q5\nuse same thing\n\n| p ∧ q | ¬(p ∧ q) | ¬(p ∧ q) ∨ R |\n| :---: | :---: | :---: |\n| F | T | T |\n| T | F | F |\n| F | T | T |\n\n| P | Q | R |\n| :---: | :---: | :---: |\n| T | F | F |\n| T | T | F |\n| F | T | F |\n\n| ¬P | ¬Q | ¬Q ∨ R | ¬P ∨ (¬Q ∨ R) |\n| :---: | :---: | :---: | :---: |\n| F | T | T | T |\n| F | F | F | F |\n| T | F | F | T |\n\n¬(p ∧ q) ∨ R ≡ ¬P ∨ (¬Q ∨ R)\n\n## Q6\n∃ x² = 16, x is integer\n\n## Q7\nnot possible",
+   "ocr_page_secs": [
+    58.5,
+    60.2
+   ],
+   "runs": [
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's answer 4+8+12+16 is the equivalent evaluated form of 4*1+4*2+4*3+4*4, implicitly using i=1 through 4. No arithmetic or notation errors are present."
+      },
+      "secs": 388.7,
+      "completion_tokens": 1545,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q2_r1"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student used the correct general term y+i and starting index i=0, but the ending index should be 3 rather than 4. No additional micro-deduction is needed because the summand is otherwise clear."
+      },
+      "secs": 374.8,
+      "completion_tokens": 1439,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 6,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student correctly identifies all three items: a is a false proposition, b is a true proposition, and c is not a proposition. No rubric key points are missing or incorrect."
+      },
+      "secs": 391.4,
+      "completion_tokens": 1190,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's final column values are correct for b → ¬a, using the equivalent form ¬b ∨ ¬a, and the ¬a column is also correct."
+      },
+      "secs": 380.1,
+      "completion_tokens": 649,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 3.5,
+      "raw": {
+       "band": "q5_banded_2",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The student shows some key transformed forms, ¬(p ∧ q) ∨ R and ¬!P ∨ (¬Q ∨ R), but the proof has significant gaps: it does not fully derive the original implications, the tables are incomplete, and no justifications are given."
+      },
+      "secs": 417.3,
+      "completion_tokens": 1549,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's answer correctly uses an existential quantifier, specifies that x is an integer, and states the predicate x² = 16, which is equivalent to the reference solution."
+      },
+      "secs": 339.9,
+      "completion_tokens": 326,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md2"
+       ],
+       "rationale": "The student's answer 'not possible' provides no translation, so it misses the universal quantifier/domain and the required implication structure. It also lacks any quantifier or connective."
+      },
+      "secs": 337.5,
+      "completion_tokens": 391,
+      "attempts": 1
+     }
+    },
+    {
+     "q1": {
+      "score": 2,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's answer 4 + 8 + 12 + 16 is an equivalent evaluated expansion for i = 1 to 4. It correctly reflects the summation range and the four terms."
+      },
+      "secs": 453.0,
+      "completion_tokens": 734,
+      "attempts": 1
+     },
+     "q2": {
+      "score": 1,
+      "raw": {
+       "deductions": [
+        "q2_r1"
+       ],
+       "micro_deductions": [],
+       "rationale": "The student used the correct general term y+i and starting index i=0, but the upper limit is 4 instead of 3, so the summation includes an extra term."
+      },
+      "secs": 509.0,
+      "completion_tokens": 924,
+      "attempts": 1
+     },
+     "q3": {
+      "score": 5.7,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [
+        "q3_md2"
+       ],
+       "rationale": "The student correctly identifies all three items, but for part c they omit the reason that it is not a proposition because it is a question, which is a minor omission."
+      },
+      "secs": 520.9,
+      "completion_tokens": 1278,
+      "attempts": 1
+     },
+     "q4": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The ¬a column is correct, and the final column values are correct for b → ¬a using the equivalent form ¬b ∨ ¬a, so no deductions apply."
+      },
+      "secs": 501.5,
+      "completion_tokens": 1102,
+      "attempts": 1
+     },
+     "q5": {
+      "score": 3.5,
+      "raw": {
+       "band": "q5_banded_2",
+       "micro_deductions": [
+        "q5_md2"
+       ],
+       "rationale": "The student attempts a truth-table/transformative proof and shows matching values for only three valuations, but the derivation is incomplete and lacks justifications for the key logical transformations."
+      },
+      "secs": 539.9,
+      "completion_tokens": 1800,
+      "attempts": 1
+     },
+     "q6": {
+      "score": 10,
+      "raw": {
+       "deductions": [],
+       "micro_deductions": [],
+       "rationale": "The student's answer includes the existential quantifier, specifies that x is an integer, and states the predicate x² = 16, so all key points are present."
+      },
+      "secs": 506.2,
+      "completion_tokens": 368,
+      "attempts": 1
+     },
+     "q7": {
+      "score": 0.0,
+      "raw": {
+       "deductions": [
+        "q7_r1",
+        "q7_r2"
+       ],
+       "micro_deductions": [
+        "q7_md2"
+       ],
+       "rationale": "The student's answer \"not possible\" provides no translation, so it misses both the universal quantifier with real-number domain and the required implication structure. It also lacks any quantifier or logical connective."
+      },
+      "secs": 525.8,
+      "completion_tokens": 626,
+      "attempts": 1
+     }
+    }
+   ]
+  }
+ },
+ "ocr_secs": 60.2,
+ "grade_secs": 2248.6
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unsloth-mtp"
+version = "0.1.0"
+description = "Easy CLI to run open-source LLMs with Unsloth and open-source MTP/DSpark/DFlash speculative decoding for qwen_grading_bench"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.0",
+    "huggingface_hub>=0.25",
+]
+
+[project.scripts]
+unsloth-mtp = "unsloth_mtp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["unsloth_mtp*"]

@@ -1,0 +1,74 @@
+[
+ {
+  "model": "qwen27b",
+  "tag": "q27",
+  "repeats": 2,
+  "ocr_secs": 46.3,
+  "grade_secs": 1263.8,
+  "name_exact": "9/10",
+  "id_exact": "10/10",
+  "in_range_pct": 83.6,
+  "per_q_in_range_pct": {
+   "q1": 100,
+   "q2": 95,
+   "q3": 100,
+   "q4": 100,
+   "q5": 60,
+   "q6": 100,
+   "q7": 30
+  },
+  "q_mae_vs_point": 1.058,
+  "mean_dist_outside_range": 0.571,
+  "parse_failures": 0,
+  "false_deductions": "6/64",
+  "errors_caught": "26/28",
+  "total_mae": 6.1,
+  "total_bias": -5.84,
+  "spearman": 0.924,
+  "run_to_run_sd": 0.38,
+  "jinyue_vs_sam_gap": 0.4,
+  "mean_completion_tokens": 1713,
+  "totals": {
+   "Alex Placeholderson": [
+    40.9,
+    40.4
+   ],
+   "Jinyue Song": [
+    36.57,
+    35.27
+   ],
+   "Sam Mockstudent": [
+    36.27,
+    35.77
+   ],
+   "Pat Synthdata": [
+    33.37,
+    33.37
+   ],
+   "Jordan Testaccount": [
+    39.6,
+    41.0
+   ],
+   "Riley Fictional": [
+    32.7,
+    32.6
+   ],
+   "Morgan Sandboxuser": [
+    41.5,
+    44.7
+   ],
+   "Casey Notarealperson": [
+    12.26,
+    12.76
+   ],
+   "Quinn Sampleonly": [
+    39.95,
+    39.95
+   ],
+   "Skyler Trainingrow": [
+    32.4,
+    32.2
+   ]
+  }
+ }
+]
