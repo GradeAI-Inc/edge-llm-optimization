@@ -1,0 +1,77 @@
+experiment: 2026-12-20_qwen38-27b-fp8-dflash2-rtxpro6000
+date: "2026-12-20"
+provenance: measured_here
+
+hardware:
+  workstation: "HP OMEN 45L"
+  cpu: "Intel Core Ultra 9 285K"
+  host_ram_gb: 64
+  gpu: "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+  vram_mib: 97887
+  tdp_watts: 300
+  compute_capability: "12.0"
+
+software:
+  os: "Ubuntu 26.04.1 LTS"
+  kernel: "7.0.0-48-generic"
+  nvidia_driver: "620.73.04 (open)"
+  cuda: "13.5"
+  docker_image: "vllm/vllm-openai:latest"
+  docker_digest: "sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56"
+  vllm_version: "0.35.0"
+  pytorch_serving: "2.14.0+cu132"
+  pytorch_training: "2.16.0+cu132"
+  transformers_training: "5.27.1"
+
+models:
+  target_repo: "Qwen/Qwen3.8-27B-FP8"
+  target_revision: "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+  draft_base_repo: "incoai/Qwen3.8-27B-DFlash2"
+  draft_base_revision: "015e795645c74b1a0eeef3b570031fb62e769bc5"
+  draft_architecture: "DFlash2DraftModel"
+  draft_layers: 5
+  draft_block_size: 8
+  draft_target_layer_ids: [5, 19, 33, 47, 61]
+  draft_selector_rank: 256
+  draft_selector_top_k: 16
+
+vllm_serving:
+  max_model_len: 64000
+  max_num_seqs: 64
+  kv_cache_dtype: "fp8_e4m3"
+  gpu_memory_utilization: 0.85
+  enable_prefix_caching: true
+  speculative_method: "dflash"
+  num_speculative_tokens: 7
+
+decoding:
+  temperature: 0.0
+  enable_thinking: false
+  thinking_control: "chat_template_kwargs"
+
+domain_adaptation:
+  train_sequences: 496
+  train_completion_tokens: 258778
+  val_sequences: 66
+  val_completion_tokens: 35203
+  task_mix:
+    structured_deductive_grading: 408
+    structured_banded_grading: 102
+    latex_math_verbatim: 51
+    rubric_generation: 1
+  trainable_params_b: 1.80
+  frozen_modules:
+    - "candidate_selector.predecessor_codebook"
+    - "candidate_selector.successor_codebook"
+    - "target.embed_tokens"
+    - "target.lm_head"
+  epochs: 12
+  best_epoch: 9
+  blocks_per_seq: 24
+  grad_accum: 8
+  optimizer: "AdamW"
+  base_lr: 4.0e-5
+  weight_decay: 0.01
+  position_decay_gamma: 5.0
+  selector_loss_weight: 0.25
+  wall_time_minutes: 17.0

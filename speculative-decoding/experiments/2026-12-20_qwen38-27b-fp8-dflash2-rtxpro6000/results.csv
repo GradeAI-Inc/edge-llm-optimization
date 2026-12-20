@@ -1,0 +1,23 @@
+method,workload,max_tokens,concurrency,requests,schema_valid,wall_s,out_tokens,agg_tok_s,per_req_tok_s,avg_ttft_ms,mean_accept_len,kv_cache_gib,quality_note,provenance
+mtp_n3,grading_json,1024,1,9,6,41.53,5016,120.77,118.80,127.2,3.18,49.70,unseen_real_exam,measured_here
+mtp_n3,grading_json,1024,8,30,24,22.36,15371,687.40,94.99,372.5,3.21,49.70,unseen_real_exam,measured_here
+mtp_n3,grading_json,1024,16,30,25,15.01,14268,950.33,74.96,758.1,3.26,49.70,unseen_real_exam,measured_here
+mtp_n3,grading_json,1024,32,60,54,22.22,26121,1175.47,49.90,1241.9,3.24,49.70,kv_usage_47.1pct,measured_here
+dflash2_stock,b0_smoke,600,1,4,,2.10,428,205.30,205.30,,4.97,46.43,PASS (text/json/vision 1.6s),measured_here
+dflash2_stock,b1_ocr_20pages,2048,1,20,,30.70,6315,205.70,205.70,,7.28,46.43,20/20 pass 0/20 degenerate,measured_here
+dflash2_stock,grading_json,600,1,6,5,16.57,2935,177.10,184.95,126.2,4.78,46.43,unseen_real_exam,measured_here
+dflash2_stock,grading_json,600,8,30,23,16.25,12353,760.27,114.80,366.4,4.89,46.43,unseen_real_exam,measured_here
+dflash2_stock,grading_json,600,16,30,25,12.35,12259,992.72,85.86,798.9,4.59,46.43,unseen_real_exam,measured_here
+dflash2_stock,grading_json,1024,1,9,9,21.14,3464,163.90,171.02,121.4,4.48,46.43,unseen_real_exam,measured_here
+dflash2_stock,grading_json,1024,8,30,24,17.77,14833,834.69,116.31,338.2,4.69,46.43,unseen_real_exam,measured_here
+dflash2_stock,grading_json,1024,16,30,29,12.60,12149,964.52,83.58,805.8,4.46,46.43,unseen_real_exam,measured_here
+dflash2_stock,grading_json,1024,32,60,53,20.79,26699,1284.18,51.62,1394.0,4.83,46.43,kv_usage_99.2pct,measured_here
+dflash2_adapted,b0_smoke,600,1,4,,2.20,428,197.30,197.30,,,46.43,PASS (text/json/vision 1.6s),measured_here
+dflash2_adapted,b1_ocr_20pages,2048,1,20,,31.50,6315,200.50,200.50,,7.20,46.43,20/20 pass 0/20 degenerate,measured_here
+dflash2_adapted,grading_json,600,1,6,5,15.25,2935,192.40,201.85,132.1,5.29,46.43,unseen_real_exam,measured_here
+dflash2_adapted,grading_json,600,8,30,25,15.50,12110,781.07,118.26,356.2,5.02,46.43,unseen_real_exam,measured_here
+dflash2_adapted,grading_json,600,16,30,27,11.35,11784,1038.03,89.40,794.4,5.09,46.43,unseen_real_exam,measured_here
+dflash2_adapted,grading_json,1024,1,9,9,19.60,3464,176.69,186.13,127.5,5.29,46.43,unseen_real_exam,measured_here
+dflash2_adapted,grading_json,1024,8,30,25,16.89,14422,854.12,121.44,383.0,5.48,46.43,unseen_real_exam,measured_here
+dflash2_adapted,grading_json,1024,16,30,27,12.28,13274,1081.32,89.39,810.1,5.09,46.43,unseen_real_exam,measured_here
+dflash2_adapted,grading_json,1024,32,60,55,19.99,25701,1285.63,52.34,1454.6,4.99,46.43,kv_usage_99.2pct,measured_here
