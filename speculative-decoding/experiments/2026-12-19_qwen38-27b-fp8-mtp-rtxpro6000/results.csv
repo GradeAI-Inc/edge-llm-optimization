@@ -1,0 +1,26 @@
+workload,mtp_n,concurrency,requests,wall_s,out_tokens,agg_tok_s,per_req_tok_s,avg_ttft_ms,mean_accept_len,kv_cache_gib,kv_cache_tokens,quality_note,provenance
+b0_smoke,0,1,4,7.90,395,50.00,50.00,,1.00,50.31,1295673,PASS (text/json/vision 6.8s),measured_here
+b0_smoke,2,1,4,3.80,408,107.20,107.20,,,49.70,1030981,PASS (text/json/vision 3.1s),measured_here
+b0_smoke,3,1,4,3.40,408,119.80,119.80,,,49.70,976551,PASS (text/json/vision 2.6s),measured_here
+b0_smoke,5,1,4,3.00,370,124.60,124.60,,,49.70,869587,PASS (text/json/vision 2.3s),measured_here
+b1_ocr_20pages,2,1,20,62.70,6315,100.70,100.70,,2.96,49.70,1030981,20/20 pass 0/20 degenerate,measured_here
+grading_json,0,1,6,66.72,3254,48.77,49.19,114.0,1.00,50.31,1295673,health_ok (600-tok cap),measured_here
+grading_json,0,8,30,39.22,12205,311.23,43.84,296.4,1.00,50.31,1295673,health_ok (25/30 under 600-tok cap),measured_here
+grading_json,0,16,30,25.72,12329,479.30,40.74,682.5,1.00,50.31,1295673,health_ok (23/30 under 600-tok cap),measured_here
+grading_json,2,1,6,32.89,3425,104.15,106.17,128.1,2.64,49.70,1030981,health_ok (600-tok cap),measured_here
+grading_json,2,8,30,20.92,11950,571.15,82.59,318.2,2.64,49.70,1030981,health_ok (25/30 under 600-tok cap),measured_here
+grading_json,2,16,30,14.70,11548,785.65,67.59,736.5,2.64,49.70,1030981,health_ok (28/30 under 600-tok cap),measured_here
+grading_json,3,1,6,27.90,3425,122.76,125.77,135.1,3.42,49.70,976551,health_ok (600-tok cap),measured_here
+grading_json,3,8,30,19.25,12441,646.30,93.04,351.0,3.42,49.70,976551,health_ok (23/30 under 600-tok cap),measured_here
+grading_json,3,16,30,13.95,12077,865.47,74.88,732.0,3.42,49.70,976551,health_ok (24/30 under 600-tok cap),measured_here
+grading_json,5,1,6,24.03,3210,133.57,137.83,144.6,4.11,49.70,869587,health_ok (600-tok cap),measured_here
+grading_json,5,8,30,19.50,12341,632.83,92.44,360.2,4.11,49.70,869587,health_ok (23/30 under 600-tok cap),measured_here
+grading_json,5,16,30,13.90,11913,857.27,73.58,812.2,4.11,49.70,869587,health_ok (26/30 under 600-tok cap),measured_here
+prefill_1.3k,0,1,1,0.20,1312,6429.70,6429.70,204.1,,50.31,1295673,prompt_tokens=1312,measured_here
+prefill_5.1k,0,1,1,0.68,5137,7558.90,7558.90,679.6,,50.31,1295673,prompt_tokens=5137,measured_here
+prefill_1.3k,2,1,1,0.21,1312,6262.80,6262.80,209.5,,49.70,1030981,prompt_tokens=1312,measured_here
+prefill_5.1k,2,1,1,0.69,5137,7437.90,7437.90,690.7,,49.70,1030981,prompt_tokens=5137,measured_here
+prefill_1.3k,3,1,1,0.21,1312,6186.90,6186.90,212.1,,49.70,976551,prompt_tokens=1312,measured_here
+prefill_5.1k,3,1,1,0.70,5137,7387.50,7387.50,695.4,,49.70,976551,prompt_tokens=5137,measured_here
+prefill_1.3k,5,1,1,0.22,1312,6066.90,6066.90,216.3,,49.70,869587,prompt_tokens=1312,measured_here
+prefill_5.1k,5,1,1,0.70,5137,7311.30,7311.30,702.6,,49.70,869587,prompt_tokens=5137,measured_here

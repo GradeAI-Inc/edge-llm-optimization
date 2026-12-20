@@ -1,0 +1,49 @@
+experiment: 2026-12-19_qwen38-27b-fp8-mtp-rtxpro6000
+date: "2026-12-19"
+provenance: measured_here
+
+hardware:
+  workstation: "HP OMEN 45L"
+  cpu: "Intel Core Ultra 9 285K"
+  host_ram_gb: 64
+  gpu: "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+  vram_mib: 97887
+  tdp_watts: 300
+  compute_capability: "12.0"
+
+software:
+  os: "Ubuntu 26.04.1 LTS"
+  kernel: "7.0.0-48-generic"
+  nvidia_driver: "620.73.04 (open)"
+  cuda: "13.5"
+  docker_image: "vllm/vllm-openai:latest"
+  docker_digest: "sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56"
+  vllm_version: "0.35.0"
+  pytorch_version: "2.14.0+cu132"
+
+model:
+  repo: "Qwen/Qwen3.8-27B-FP8"
+  revision: "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+  weight_format: "FP8 (official block FP8)"
+
+vllm_serving:
+  max_model_len: 64000
+  max_num_seqs: 64
+  kv_cache_dtype: "fp8_e4m3"
+  gpu_memory_utilization: 0.85
+  enable_prefix_caching: true
+  speculative_method: "mtp"
+  num_speculative_tokens_sweep: [0, 2, 3, 5]
+
+decoding:
+  temperature: 0.0
+  enable_thinking: false
+  thinking_control: "chat_template_kwargs"
+  part_a_max_tokens: 600
+  b0_speed_max_tokens: 600
+
+workloads:
+  b0_smoke: "text + json_schema + 1-page vision + 600-tok decode"
+  b1_ocr: "20 scanned handwritten discrete-math pages (serial, MTP n=2)"
+  part_a_grading: "30 student x question calls with guided_json deductive verdict schema"
+  concurrency_levels: [1, 8, 16]
